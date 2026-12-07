@@ -215,7 +215,7 @@ checksum = "ed5909b6e89a2db4456e54cd5f673791d7eca6732202bbf2a9cc504fe2f9b84a"
 [[package]]
 name = "hologram-archive"
 version = "0.6.0"
-source = "git+https://github.com/Hologram-Technologies/hologram?rev=18f553d8578997ce32e7b653786a0bcf9b09a2c0#18f553d8578997ce32e7b653786a0bcf9b09a2c0"
+source = "git+https://github.com/Hologram-Technologies/hologram-compute?rev=18f553d8578997ce32e7b653786a0bcf9b09a2c0#18f553d8578997ce32e7b653786a0bcf9b09a2c0"
 dependencies = [
  "bytemuck",
  "hashbrown 0.15.5",
@@ -234,7 +234,7 @@ dependencies = [
 [[package]]
 name = "hologram-backend"
 version = "0.6.0"
-source = "git+https://github.com/Hologram-Technologies/hologram?rev=18f553d8578997ce32e7b653786a0bcf9b09a2c0#18f553d8578997ce32e7b653786a0bcf9b09a2c0"
+source = "git+https://github.com/Hologram-Technologies/hologram-compute?rev=18f553d8578997ce32e7b653786a0bcf9b09a2c0#18f553d8578997ce32e7b653786a0bcf9b09a2c0"
 dependencies = [
  "bytemuck",
  "hologram-host",
@@ -252,7 +252,7 @@ dependencies = [
 [[package]]
 name = "hologram-bare-hal"
 version = "0.6.0"
-source = "git+https://github.com/Hologram-Technologies/hologram?rev=18f553d8578997ce32e7b653786a0bcf9b09a2c0#18f553d8578997ce32e7b653786a0bcf9b09a2c0"
+source = "git+https://github.com/Hologram-Technologies/hologram-compute?rev=18f553d8578997ce32e7b653786a0bcf9b09a2c0#18f553d8578997ce32e7b653786a0bcf9b09a2c0"
 dependencies = [
  "async-trait",
  "spin",
@@ -261,7 +261,7 @@ dependencies = [
 [[package]]
 name = "hologram-exec"
 version = "0.6.0"
-source = "git+https://github.com/Hologram-Technologies/hologram?rev=18f553d8578997ce32e7b653786a0bcf9b09a2c0#18f553d8578997ce32e7b653786a0bcf9b09a2c0"
+source = "git+https://github.com/Hologram-Technologies/hologram-compute?rev=18f553d8578997ce32e7b653786a0bcf9b09a2c0#18f553d8578997ce32e7b653786a0bcf9b09a2c0"
 dependencies = [
  "hashbrown 0.15.5",
  "hologram-archive",
@@ -279,7 +279,7 @@ dependencies = [
 [[package]]
 name = "hologram-graph"
 version = "0.6.0"
-source = "git+https://github.com/Hologram-Technologies/hologram?rev=18f553d8578997ce32e7b653786a0bcf9b09a2c0#18f553d8578997ce32e7b653786a0bcf9b09a2c0"
+source = "git+https://github.com/Hologram-Technologies/hologram-compute?rev=18f553d8578997ce32e7b653786a0bcf9b09a2c0#18f553d8578997ce32e7b653786a0bcf9b09a2c0"
 dependencies = [
  "hologram-ops",
  "hologram-types",
@@ -290,7 +290,7 @@ dependencies = [
 [[package]]
 name = "hologram-host"
 version = "0.6.0"
-source = "git+https://github.com/Hologram-Technologies/hologram?rev=18f553d8578997ce32e7b653786a0bcf9b09a2c0#18f553d8578997ce32e7b653786a0bcf9b09a2c0"
+source = "git+https://github.com/Hologram-Technologies/hologram-compute?rev=18f553d8578997ce32e7b653786a0bcf9b09a2c0#18f553d8578997ce32e7b653786a0bcf9b09a2c0"
 dependencies = [
  "uor-foundation",
  "uor-foundation-sdk",
@@ -300,7 +300,7 @@ dependencies = [
 [[package]]
 name = "hologram-net-bare"
 version = "0.6.0"
-source = "git+https://github.com/Hologram-Technologies/hologram?rev=18f553d8578997ce32e7b653786a0bcf9b09a2c0#18f553d8578997ce32e7b653786a0bcf9b09a2c0"
+source = "git+https://github.com/Hologram-Technologies/hologram-compute?rev=18f553d8578997ce32e7b653786a0bcf9b09a2c0#18f553d8578997ce32e7b653786a0bcf9b09a2c0"
 dependencies = [
  "async-trait",
  "hashbrown 0.15.5",
@@ -312,7 +312,7 @@ dependencies = [
 [[package]]
 name = "hologram-ops"
 version = "0.6.0"
-source = "git+https://github.com/Hologram-Technologies/hologram?rev=18f553d8578997ce32e7b653786a0bcf9b09a2c0#18f553d8578997ce32e7b653786a0bcf9b09a2c0"
+source = "git+https://github.com/Hologram-Technologies/hologram-compute?rev=18f553d8578997ce32e7b653786a0bcf9b09a2c0#18f553d8578997ce32e7b653786a0bcf9b09a2c0"
 dependencies = [
  "hologram-host",
  "hologram-types",
@@ -325,7 +325,7 @@ dependencies = [
 [[package]]
 name = "hologram-realizations"
 version = "0.6.0"
-source = "git+https://github.com/Hologram-Technologies/hologram?rev=18f553d8578997ce32e7b653786a0bcf9b09a2c0#18f553d8578997ce32e7b653786a0bcf9b09a2c0"
+source = "git+https://github.com/Hologram-Technologies/hologram-compute?rev=18f553d8578997ce32e7b653786a0bcf9b09a2c0#18f553d8578997ce32e7b653786a0bcf9b09a2c0"
 dependencies = [
  "hologram-substrate-core",
 ]
@@ -333,7 +333,7 @@ dependencies = [
 [[package]]
 name = "hologram-runtime"
 version = "0.6.0"
-source = "git+https://github.com/Hologram-Technologies/hologram?rev=18f553d8578997ce32e7b653786a0bcf9b09a2c0#18f553d8578997ce32e7b653786a0bcf9b09a2c0"
+source = "git+https://github.com/Hologram-Technologies/hologram-compute?rev=18f553d8578997ce32e7b653786a0bcf9b09a2c0#18f553d8578997ce32e7b653786a0bcf9b09a2c0"
 dependencies = [
  "async-trait",
  "hashbrown 0.15.5",
@@ -345,7 +345,7 @@ dependencies = [
 [[package]]
 name = "hologram-runtime-bare"
 version = "0.6.0"
-source = "git+https://github.com/Hologram-Technologies/hologram?rev=18f553d8578997ce32e7b653786a0bcf9b09a2c0#18f553d8578997ce32e7b653786a0bcf9b09a2c0"
+source = "git+https://github.com/Hologram-Technologies/hologram-compute?rev=18f553d8578997ce32e7b653786a0bcf9b09a2c0#18f553d8578997ce32e7b653786a0bcf9b09a2c0"
 dependencies = [
  "hashbrown 0.15.5",
  "hologram-runtime",
@@ -357,7 +357,7 @@ dependencies = [
 [[package]]
 name = "hologram-store-mem"
 version = "0.6.0"
-source = "git+https://github.com/Hologram-Technologies/hologram?rev=18f553d8578997ce32e7b653786a0bcf9b09a2c0#18f553d8578997ce32e7b653786a0bcf9b09a2c0"
+source = "git+https://github.com/Hologram-Technologies/hologram-compute?rev=18f553d8578997ce32e7b653786a0bcf9b09a2c0#18f553d8578997ce32e7b653786a0bcf9b09a2c0"
 dependencies = [
  "hashbrown 0.15.5",
  "hologram-substrate-core",
@@ -367,7 +367,7 @@ dependencies = [
 [[package]]
 name = "hologram-substrate-core"
 version = "0.6.0"
-source = "git+https://github.com/Hologram-Technologies/hologram?rev=18f553d8578997ce32e7b653786a0bcf9b09a2c0#18f553d8578997ce32e7b653786a0bcf9b09a2c0"
+source = "git+https://github.com/Hologram-Technologies/hologram-compute?rev=18f553d8578997ce32e7b653786a0bcf9b09a2c0#18f553d8578997ce32e7b653786a0bcf9b09a2c0"
 dependencies = [
  "async-trait",
  "hashbrown 0.15.5",
@@ -378,7 +378,7 @@ dependencies = [
 [[package]]
 name = "hologram-types"
 version = "0.6.0"
-source = "git+https://github.com/Hologram-Technologies/hologram?rev=18f553d8578997ce32e7b653786a0bcf9b09a2c0#18f553d8578997ce32e7b653786a0bcf9b09a2c0"
+source = "git+https://github.com/Hologram-Technologies/hologram-compute?rev=18f553d8578997ce32e7b653786a0bcf9b09a2c0#18f553d8578997ce32e7b653786a0bcf9b09a2c0"
 dependencies = [
  "hologram-host",
  "uor-foundation",
