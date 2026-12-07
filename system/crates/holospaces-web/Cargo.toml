@@ -15,13 +15,13 @@ crate-type = ["cdylib"]
 # The engine, by reference (ADR-006), from the pinned submodule. (Excluded from the
 # host workspace; built from source for wasm32 by scripts/the Pages deploy.)
 holospaces = { path = "../../holospaces/crates/holospaces" }
-hologram-store-mem = { git = "https://github.com/Hologram-Technologies/hologram", rev = "18f553d8578997ce32e7b653786a0bcf9b09a2c0", package = "hologram-store-mem" }
-hologram-substrate-core = { git = "https://github.com/Hologram-Technologies/hologram", rev = "18f553d8578997ce32e7b653786a0bcf9b09a2c0", package = "hologram-substrate-core" }
+hologram-store-mem = { git = "https://github.com/Hologram-Technologies/hologram-compute", rev = "18f553d8578997ce32e7b653786a0bcf9b09a2c0", package = "hologram-store-mem" }
+hologram-substrate-core = { git = "https://github.com/Hologram-Technologies/hologram-compute", rev = "18f553d8578997ce32e7b653786a0bcf9b09a2c0", package = "hologram-substrate-core" }
 # The substrate runtime + the interpreter ContainerEngine (wasmi, no_std) — so
 # the browser peer actually boots userland containers (ADR-008; arc42 ch.7). The
 # wasmi interpreter runs in wasm32 where a JIT cannot.
-hologram-runtime = { git = "https://github.com/Hologram-Technologies/hologram", rev = "18f553d8578997ce32e7b653786a0bcf9b09a2c0", package = "hologram-runtime" }
-hologram-runtime-bare = { git = "https://github.com/Hologram-Technologies/hologram", rev = "18f553d8578997ce32e7b653786a0bcf9b09a2c0", package = "hologram-runtime-bare", features = ["std"] }
+hologram-runtime = { git = "https://github.com/Hologram-Technologies/hologram-compute", rev = "18f553d8578997ce32e7b653786a0bcf9b09a2c0", package = "hologram-runtime" }
+hologram-runtime-bare = { git = "https://github.com/Hologram-Technologies/hologram-compute", rev = "18f553d8578997ce32e7b653786a0bcf9b09a2c0", package = "hologram-runtime-bare", features = ["std"] }
 wasm-bindgen = "0.2"
 js-sys = "0.3"
 serde_json = "1"

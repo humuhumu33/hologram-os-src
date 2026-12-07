@@ -15,7 +15,7 @@ path = "src/main.rs"
 holospaces = { path = "../../holospaces/crates/holospaces", default-features = false }
 # The in-memory KappaStore for the streamed boot (so the rootfs is read sector-by-
 # sector — no single 325 MiB Vec that wasm32-wasi's allocator chokes on).
-hologram-store-mem = { git = "https://github.com/Hologram-Technologies/hologram", rev = "18f553d8578997ce32e7b653786a0bcf9b09a2c0", package = "hologram-store-mem", default-features = false }
+hologram-store-mem = { git = "https://github.com/Hologram-Technologies/hologram-compute", rev = "18f553d8578997ce32e7b653786a0bcf9b09a2c0", package = "hologram-store-mem", default-features = false }
 
 # Match the browser peer's codegen profile (the bug is opt-dependent): the wasm
 # this produces should mis-compile the same way the deployed peer does.
